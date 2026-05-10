@@ -1,0 +1,212 @@
+.{
+	margin: 0;
+	padding: 0;
+}
+.logo{
+		color: red;
+		font-size: 40px;
+		font-family: cursive;
+		float: left;
+		padding-top:.6% ;
+		cursor: pointer;
+		font-family: times new roman;
+
+	}
+	.menu{
+		width: 600px;
+		float: left;
+		height: 70px;
+	}
+	ul{
+		float: left;
+		display: flex;
+		padding-top: 30px;
+		justify-content: center;
+		align-items: center;
+		margin-left: 14%;
+	}
+	ul li{
+		list-style: none;
+		margin-left: 60px;
+		font-size: 16px;
+	}
+	ul li a{
+		text-decoration: none;
+		color: blue;
+		font-size: 20px;
+		font-family:arial;
+	}
+	body{
+		background-image: url(qa.JFIF );
+		background-repeat: no-repeat;
+		background-size: 100%;
+	}
+	ul li a:hover{
+	color: orange;
+}
+		.search{
+			width: 330px;
+			float: left;
+			margin-top: 20px;
+			margin-left: 270px;
+		}
+		.srch{
+		font-size: 10px;
+		font-family: times new roman;
+		width: 200px;
+		height: 40px;
+		background: transparent;
+		border: solid orange;
+		margin-top: 13px;
+		color: white;
+		border-right: n 
+		one;
+		font-size: 16px;
+		float: left;
+		padding: 10px;
+		border-bottom-left-radius: 5px;
+		border-top-left-radius: 5px;
+	}
+	.btn{
+		width: 100px;
+		height: 40px;
+		background: black;
+		border: 2px solid blue;
+		margin-top: 13px;
+		color: white;
+		font-size: 15px;
+		border-bottom-right-radius: 5px;
+		border-bottom-right-radius: 5px;
+	}
+	.btn:focus{
+		outline: none;
+	}
+	.srch:focus{
+		outline: none;
+	}
+	.ISMACIIL{
+
+		width: 1200px;
+		height: 0;
+		margin: 0;
+		color: white;
+		position: absolute;
+		padding-left: 20px;
+		padding-top: 90px;
+		font-family: arial;
+		letter-spacing: 1.2px;
+		line-height: 30px;
+		to:text-align:left;
+	}
+	.ISMACIIL.par{
+		padding-left: 20px;
+		padding-bottom: 25px;
+		font-family: arial;
+		letter-spacing: 1.2px;
+		line-height: 30px;
+	}
+	. h1{
+		font-family: times roman;
+		font-size: 50px;
+		padding-left:20px ;
+		margin-top: 9%;
+		letter-spacing: 2px;
+	}
+	.cn{
+		width: 160px;
+		height: 40px;
+		background: orange;
+		border: none;
+		margin-bottom: 10px;
+		margin-left: 20px;
+		font-size: 18px;
+		border-radius: 10px;
+		cursor: pointer;
+		transition: .4s ease;
+	}
+	.cn:hover{
+		background-color: white;
+	}
+	.ISMACIIL span{
+		color: orange;
+		font-size: 50px;
+	}
+	.form{
+		width: 300px;
+		height: 500px;
+		position: absolute;
+		top: 120px;
+		left: 1120px;
+		border-radius: 10px;
+		padding: 20px;
+		background-color: rgba(0, 0, 0, 0.85);
+
+	}
+	.form h2{
+		width: 220px;
+		font-family: sans-serif;
+		text-align: left;
+		color: orange;
+		font-size: 22px;
+		background-color: white;
+		border-radius:10px;
+		margin: 2px;
+		padding: 8px;
+		margin-left: 20px;
+	}
+.form input{
+	width: 240px;
+	height: 35px;
+	background: transparent;
+	border-bottom: 1px solid orange;
+	border-top: none;
+	border-right: none;
+	border-left: none;
+	color: white;
+	font-size: 15px;
+	letter-spacing: 1px;
+	font-family: sans-serif;
+	margin-top: 70px;
+	margin-left: 20px;
+
+}
+.form input:focus{
+	outline: none;
+}
+::placeholder{
+	color: white;
+	font-family: arial;
+}
+.btn{
+	width: 240;
+	height: 40px;
+	background: black;
+	cursor: pointer;
+	color: white;
+	margin-left: 20px;
+}
+.btn:hover{
+	background: white;
+	color: orange;
+	transition: .4s ease;
+}
+.btn a{
+	text-decoration: none;
+	color: white;
+	font-weight: bold;
+}
+.form .link{
+	font-family: arial;
+	font-size: 17px;
+	padding-top: 20px;
+	text-align: center;
+}
+.form .link a{
+	text-decoration: none;
+	color: orange;
+}
+.liw{
+	padding-top: 15px;
+	padding-bottom: 10px;
+	text-align: center;
+}
